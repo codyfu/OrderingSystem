@@ -1,0 +1,55 @@
+# =====================================================================
+# Java / Maven 專案通用 .gitignore
+# =====================================================================
+
+# ===== Java 編譯輸出 =====
+*.class
+target/
+build/
+out/
+bin/
+
+# ===== 套件檔（Maven 專案靠 pom.xml 管理相依，不需 commit jar/war） =====
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# ===== 日誌檔 / JVM 崩潰報告 =====
+*.log
+hs_err_pid*
+replay_pid*
+
+# ===== Eclipse =====
+.classpath
+.project
+.settings/
+.metadata/
+.factorypath
+.apt_generated/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===== VS Code =====
+.vscode/
+
+# ===== NetBeans =====
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ===== 作業系統產生的檔案 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+excalidraw.log
+.idea
